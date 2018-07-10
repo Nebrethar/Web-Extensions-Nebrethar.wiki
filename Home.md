@@ -18,7 +18,7 @@
  Function? Turns all spaces (" ") pink when opened.<br />
  Working? Yes
  
- Idle<br />
+ Idle - Finder<br />
  Function? Turns all spaces (" ") pink after user is idle for 15 seconds.<br />
  Working? No
  
