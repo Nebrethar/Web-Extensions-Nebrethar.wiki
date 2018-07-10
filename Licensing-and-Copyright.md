@@ -8,6 +8,8 @@ https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtensi
 
 This is a list of the outside contributions provided to each individual project.
 
+# CODE
+
 **TEMPLATE:** <br />
 Manifest structure provided by https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
@@ -37,3 +39,29 @@ All code is built from the "Your Second Web Extension" tutorial and customized. 
 The snippet of code for xpld.js file is credited to the page https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/management/uninstallSelf<br />
 HTML and Manifest documents modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
  
+# ICONS
+
+**TEMPLATE:** <br />
+Uses no icons
+
+**borderify:**<br />
+Icons retrieved from https://upload.wikimedia.org/wikipedia/commons/2/25/Red.svg <br />
+and modified using MS Paint.<br />
+ 
+**data:**<br />
+Uses no icons
+
+**Finder:**<br />
+Icons retrieved from https://pixabay.com/en/clock-day-hour-measure-minute-160966/ <br />
+and modified using MS Paint.
+
+**Idle - Finder:**<br />
+Icons retrieved from https://pixabay.com/en/clock-day-hour-measure-minute-160966/ <br />
+and modified using MS Paint.
+ 
+**pbjellify:**
+All code is built from the "Your Second Web Extension" tutorial and customized. The tutorial can be found here:<br /> https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
+ 
+**self-deleter:**
+The snippet of code for xpld.js file is credited to the page https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/management/uninstallSelf<br />
+HTML and Manifest documents modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
