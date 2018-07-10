@@ -2,9 +2,14 @@ Welcome to the Web-Extensions-Nebrethar wiki!
 
 This is where you will find licensing and copyright information for the Web-Extensions-Nebrethar repository.
 
+## Mozilla 
 The overall structure for these web extensions is provided by the Mozilla Web Extensions Tutorials. These can be found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/<br />
+This project was very heavily based in mozilla's code, as it is full of new concepts to me as a developer.
+
 I primarily used the "Your Second Web Extension" tutorial. It can be found here:<br /> 
 https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
+
+All Mozilla code, content, and ideas are © Mozilla and individual contributors.
 
 This is a list of the outside contributions provided to each individual project.
 
@@ -41,6 +46,8 @@ HTML and Manifest documents modified from code found at https://developer.mozill
  
 # ICONS
 
+All icons are used under Open Content license and are labeled for reuse with modification.
+
 **TEMPLATE:** <br />
 Uses no icons
 
@@ -60,8 +67,10 @@ Icons retrieved from https://pixabay.com/en/clock-day-hour-measure-minute-160966
 and modified using MS Paint.
  
 **pbjellify:**
-All code is built from the "Your Second Web Extension" tutorial and customized. The tutorial can be found here:<br /> https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
+Icons retrieved from https://piq.codeus.net/picture/132918/Peanut-Butter-Jelly-Time! <br />
+and modified using MS Paint.
+pbjt.gif retrieved from https://upload.wikimedia.org/wikipedia/commons/4/4b/Adam7_make_awesome_face.gif <br />
  
 **self-deleter:**
-The snippet of code for xpld.js file is credited to the page https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/management/uninstallSelf<br />
-HTML and Manifest documents modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
+Icons retrieved from https://commons.wikimedia.org/wiki/File:Explosion.svg <br />
+and modified using MS paint.
