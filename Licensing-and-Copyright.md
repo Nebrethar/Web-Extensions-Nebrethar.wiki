@@ -10,7 +10,8 @@ TEMPLATE: <br />
 Manifest structure provided by https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
 borderify:<br />
-Icons retrieved from https://upload.wikimedia.org/wikipedia/commons/2/25/Red.svg and modified using MS Paint.<br />
+Icons retrieved from https://upload.wikimedia.org/wikipedia/commons/2/25/Red.svg <br />
+and modified using MS Paint.<br />
 Code copied from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_first_WebExtension.
  
 data:<br />
