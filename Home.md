@@ -1,6 +1,6 @@
-Welcome to the Web-Extensions-Nebrethar wiki
+ Welcome to the Web-Extensions-Nebrethar wiki
 
-Here if where you will find the status of each project.
+ Here if where you will find the status of each project.
  
  TEMPLATE - A simple template in my style.<br />
  Function? A clean slate for development of future web extensions.<br />
@@ -17,10 +17,6 @@ Here if where you will find the status of each project.
  Finder<br />
  Function? Turns all spaces (" ") pink when opened.<br />
  Working? Yes
- 
- Idle - Finder<br />
- Function? Turns all spaces pink after user is idle for 5 seconds.<br />
- Working? No
  
  Idle<br />
  Function? Plays a sound after user is idle for 15 seconds.<br />
