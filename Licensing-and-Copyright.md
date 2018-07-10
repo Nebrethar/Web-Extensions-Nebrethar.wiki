@@ -11,7 +11,7 @@ https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtensi
 
 All Mozilla code, content, and ideas are © Mozilla and individual contributors.
 
-This is a list of the outside contributions provided to each individual project.
+Below is a list of the outside contributions provided to each individual project.
 
 # CODE
 
