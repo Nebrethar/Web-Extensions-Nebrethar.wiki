@@ -9,7 +9,7 @@ This project was very heavily based in mozilla's code, as it is full of new conc
 I primarily used the "Your Second Web Extension" tutorial. It can be found here:<br /> 
 https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
-All Mozilla code, content, and ideas are © Mozilla and individual contributors.
+**All Mozilla code, content, and ideas are © Mozilla and individual contributors.**
 
 Below is a list of the outside contributions provided to each individual project.
 
