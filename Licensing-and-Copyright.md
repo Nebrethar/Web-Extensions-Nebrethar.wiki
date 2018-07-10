@@ -2,7 +2,9 @@ Welcome to the Web-Extensions-Nebrethar wiki!
 
 This is where you will find licensing and copyright information for the Web-Extensions-Nebrethar repository.
 
-The overall structure for these web extensions is provided by the Mozilla Web Extensions Tutorial. This can be found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/
+The overall structure for these web extensions is provided by the Mozilla Web Extensions Tutorials. These can be found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/<br />
+I primarily used the "Your Second Web Extension" tutorial. It can be found here:<br /> 
+https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
 This is a list of the outside contributions provided to each individual project.
 
@@ -16,19 +18,22 @@ Code copied from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_
  
 data:<br />
 Function for data.js copied from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/StreamFilter/ondata<br />
-HTML, CSS, and Manifest documents modified from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
+HTML, CSS, and Manifest documents modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
 Finder: <br />
 Function and function call for finder.js modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/find/find<br />
-HTML, CSS, and Manifest documents modified from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
+HTML, CSS, and Manifest documents modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
 Idle - Finder:<br />
 Code for finder.js modified from code found at:<br />
 1). https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/find/find<br />
 2). https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/idle<br />
-HTML, CSS, and Manifest documents modified from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
+HTML, CSS, and Manifest documents modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
  
 pbjellify:
+All code is built from the "Your Second Web Extension" tutorial and customized. The tutorial can be found here:<br /> https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
  
 self-deleter:
+The snippet of code for xpld.js file is credited to the page https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/management/uninstallSelf<br />
+HTML and Manifest documents modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
  
