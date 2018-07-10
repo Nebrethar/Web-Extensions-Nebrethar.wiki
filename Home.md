@@ -19,7 +19,7 @@
  Working? Yes
  
  Idle<br />
- Function? Plays a sound after user is idle for 15 seconds.<br />
+ Function? Turns all spaces (" ") pink after user is idle for 15 seconds.<br />
  Working? No
  
  pbjellify<br />
