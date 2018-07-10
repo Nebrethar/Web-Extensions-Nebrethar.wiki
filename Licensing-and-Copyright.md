@@ -20,7 +20,7 @@ Code copied from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_
 Function for data.js copied from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/StreamFilter/ondata<br />
 HTML, CSS, and Manifest documents modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
-**Finder: **<br />
+**Finder:**<br />
 Function and function call for finder.js modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/find/find<br />
 HTML, CSS, and Manifest documents modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
