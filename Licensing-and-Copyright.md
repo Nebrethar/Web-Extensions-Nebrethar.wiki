@@ -6,25 +6,25 @@ The overall structure for these web extensions is provided by the Mozilla Web Ex
 
 This is a list of the outside contributions provided to each individual project.
 
-TEMPLATE: 
+TEMPLATE: <br />
 Manifest structure provided by https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
-borderify:
-Icons retrieved from https://upload.wikimedia.org/wikipedia/commons/2/25/Red.svg and modified using MS Paint.
+borderify:<br />
+Icons retrieved from https://upload.wikimedia.org/wikipedia/commons/2/25/Red.svg and modified using MS Paint.<br />
 Code copied from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_first_WebExtension.
  
-data:
-Function for data.js copied from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/StreamFilter/ondata
+data:<br />
+Function for data.js copied from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/webRequest/StreamFilter/ondata<br />
 HTML, CSS, and Manifest documents modified from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
-Finder: 
-Function and function call for finder.js modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/find/find
+Finder: <br />
+Function and function call for finder.js modified from code found at https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/find/find<br />
 HTML, CSS, and Manifest documents modified from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
 
-Idle - Finder:
-Code for finder.js modified from code found at:
-1). https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/find/find
-2). https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/idle
+Idle - Finder:<br />
+Code for finder.js modified from code found at:<br />
+1). https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/find/find<br />
+2). https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/idle<br />
 HTML, CSS, and Manifest documents modified from https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Your_second_WebExtension
  
 pbjellify:
